@@ -1,0 +1,7 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Controle de Estoque
+Comment=Sistema de Controle de Estoque da Papelaria
+Exec=java -jar /home/meta/Documentos/DS-02/controle-de-estoque-papelaria-main/ControleEstoque.jar
+Terminal=true
